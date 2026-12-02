@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # GitaPath
 
 An interactive Bhagavad Gita reader built with HTML, CSS and vanilla JavaScript (ES modules, Fetch API, Local Storage). No frameworks, no build step.
@@ -18,3 +19,6 @@ See `docs/api-notes.md`. English translation: Shri Purohit Swami via the Vedic S
 
 ## Structure
 `js/api.js` network + fallbacks · `storage.js` all Local Storage · `verses.js` verse card, notes, verse of the day · `chapters.js`, `chapter.js`, `home.js`, `favorites.js` page controllers · `main.js` header/footer · `css/base.css`, `css/components.css`.
+=======
+# BhagavadGita
+>>>>>>> 66943931e354704f512b7994c5f71a006313c974
